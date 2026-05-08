@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diff Checker - Free Online Text Comparison Tool</title>
+    <meta name="description" content="Free online diff checker. Compare two texts side by side and find the differences instantly. Highlight additions, deletions, and changes.">
+    <meta name="keywords" content="diff checker online, text comparison, compare text, find differences, diff tool">
+    <link rel="canonical" href="https://jko-yohan.github.io/diff-checker/">
+    <meta property="og:title" content="Diff Checker - Free Online Text Comparison Tool">
+    <meta property="og:description" content="Compare two texts and find differences instantly with highlighting.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jko-yohan.github.io/diff-checker/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4754582635962628" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1>Diff Checker</h1>
+        <p class="subtitle">Compare two texts and find the differences</p>
+    </header>
+    <main>
+        <div class="toolbar">
+            <button id="btn-compare" class="btn btn-primary">Compare</button>
+            <button id="btn-swap" class="btn">Swap</button>
+            <button id="btn-clear" class="btn">Clear</button>
+            <span id="diff-stats" class="diff-stats"></span>
+        </div>
+        <div class="editor-container">
+            <div class="editor-panel">
+                <label for="text-original">Original Text</label>
+                <textarea id="text-original" placeholder="Paste original text here..." spellcheck="false"></textarea>
+            </div>
+            <div class="editor-panel">
+                <label for="text-modified">Modified Text</label>
+                <textarea id="text-modified" placeholder="Paste modified text here..." spellcheck="false"></textarea>
+            </div>
+        </div>
+        <div id="diff-output" class="diff-output"></div>
+
+        <section class="info-section">
+            <h2>Online Diff Checker</h2>
+            <p>Compare two blocks of text to find differences between them. This free diff checker highlights additions in green and deletions in red, making it easy to spot changes. Perfect for comparing code, documents, or any text content.</p>
+            <h2>Features</h2>
+            <ul>
+                <li>Line-by-line text comparison</li>
+                <li>Color-coded additions and deletions</li>
+                <li>Swap texts with one click</li>
+                <li>Works entirely in your browser</li>
+            </ul>
+        </section>
+
+        <div class="ad-placeholder">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-4754582635962628"
+                 data-ad-slot=""
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+    </main>
+    <footer>
+        <p>All processing runs locally in your browser. No data is sent to any server.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
